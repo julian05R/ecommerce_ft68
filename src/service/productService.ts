@@ -4,7 +4,7 @@ const API_URL = process.env.NEXT_PUBLIC_API_URL;
 export async function getProductsDB(): Promise<IProduct[]> {
     try {
     const response = await fetch (`${API_URL}/products` , {
-        cache: "no-cache"
+        cache: "force-cache"
     })
     const products : IProduct[] = await response.json();
     return products;  

@@ -1,4 +1,5 @@
 import  CardList  from "@/components/CardList"
+export const dynamic = 'force-dynamic';
 
 
 
